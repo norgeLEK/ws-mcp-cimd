@@ -1,0 +1,19 @@
+{
+  "client_id": "https://norgelek.github.io/ws-mcp-cimd/client.json",
+  "client_name": "norgelek HackerOne research client",
+  "client_uri": "https://norgelek.github.io/ws-mcp-cimd/",
+  "logo_uri": "https://norgelek.github.io/ws-mcp-cimd/logo.png",
+  "redirect_uris": [
+    "https://norgelek.github.io/ws-mcp-cimd/cb",
+    "http://localhost:3000/callback"
+  ],
+  "grant_types": ["authorization_code", "refresh_token"],
+  "response_types": ["code"],
+  "token_endpoint_auth_method": "none",
+  "scope": "api:read tools:execute accountdetailed:read transactions:read investments:read",
+  "jwks": {
+    "keys": [
+      {"kty":"EC","crv":"P-256","x":"isiczOGQJfMntAE47iZ3FfieDZPN2rtADulWO1JC01g","y":"QDjPTpP8Inzl6QBF5PD6CixpSPzM4wHCirfh8VLIht4","use":"sig","alg":"ES256","kid":"norgelek1"}
+    ]
+  }
+}
